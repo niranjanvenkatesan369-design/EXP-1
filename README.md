@@ -102,7 +102,8 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-[DocScanner 2 Dec 2026 9-34 pm.pdf](https://github.com/user-attachments/files/35752433/DocScanner.2.Dec.2026.9-34.pm.pdf)
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-02 at 9 41 18 PM" src="https://github.com/user-attachments/assets/eb99d03a-c25d-4671-8b0d-2d224fe98489" />
 
 
 **Figure 5:** KVL calculation
@@ -112,9 +113,11 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
-[DocScanner 2 Dec 2026 9-34 pm(1).pdf](https://github.com/user-attachments/files/35752479/DocScanner.2.Dec.2026.9-34.pm.1.pdf)
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-02 at 9 41 30 PM" src="https://github.com/user-attachments/assets/2e7178b4-9e3c-4edc-9a9b-0e19d07b5191" />
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-02 at 9 41 48 PM" src="https://github.com/user-attachments/assets/4d1af3f4-f6f6-4cec-881c-aefcb9510cae" />
 
-[DocScanner 2 Dec 2026 9-35 pm.pdf](https://github.com/user-attachments/files/35752440/DocScanner.2.Dec.2026.9-35.pm.pdf)
+
+
 
 
 **Figure 6:** KCL calculation
