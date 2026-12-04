@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | NIRANJAN V | **Reg. No.:** | 26018155 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 12/9/2026| **Batch / Section:** | |
 
 ---
 
